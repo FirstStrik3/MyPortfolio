@@ -1,0 +1,6 @@
+:root {
+  --skin-color: #10b981;
+  --skin-color-rgb: 16, 185, 129;
+  --skin-glow: rgba(16, 185, 129, 0.35);
+  --skin-gradient: linear-gradient(135deg, #10b981 0%, #047857 100%);
+}

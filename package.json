@@ -1,0 +1,20 @@
+{
+  "name": "modern-developer-portfolio",
+  "version": "1.0.0",
+  "description": "High-performance, responsive personal portfolio website ready for Vercel deployment.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "developer-portfolio",
+    "vercel",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Alex Morgan",
+  "license": "MIT"
+}
